@@ -18,8 +18,8 @@ API: https://dummyjson.com/products
 React (functional components + hooks), Vite, React Router, Tailwind CSS
 
 ## Setup
-1. `git clone https://github.com/eman083/product-explorer.git`
-2. `cd product-explorer`
+1. `git clone https://github.com/eman083/product.git`
+2. `cd product`
 3. `npm install`
 4. `npm run dev`
 5. Open `http://localhost:5173`
